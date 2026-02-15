@@ -1,0 +1,21 @@
+﻿@using CenterPsyhologiAndDevelopment.Data.Entities
+@model IList<Courses>
+
+<h2>Список курсов</h2>
+
+<ul>
+    @foreach (Courses course in Model)
+    {
+        <li>
+            Идентификатор: @course.Id |
+            Название: @course.View |
+            Тип: @course.Type |
+            Форма: @course.Form |
+            Категория: @course.Kategory
+        </li>
+    }
+</ul>
+
+<hr />
+<!-- Ссылка на страницу добавления -->
+<a asp-controller="Courses" asp-action="Add" class="btn btn-primary">Добавить новый курс</a>
